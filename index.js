@@ -1,4 +1,3 @@
-require('dotenv').config();
 const { makeWASocket, DisconnectReason, downloadMediaMessage } = require('@whiskeysockets/baileys');
 const TelegramBot = require('node-telegram-bot-api');
 const mongoose = require('mongoose');
@@ -6,9 +5,10 @@ const axios = require('axios');
 const pino = require('pino');
 const { useMongoDBAuthState } = require('./mongoAuth');
 
-const MONGODB_URI = process.env.MONGODB_URI;
-const TELEGRAM_TOKEN = process.env.TELEGRAM_TOKEN;
-const TELEGRAM_GROUP_ID = process.env.TELEGRAM_GROUP_ID;
+// Credentials Directly Added
+const MONGODB_URI = "mongodb+srv://aroshaxkalpana_db_user:f2UmQJziBGiTuNCX@cluster0.4a2jzh2.mongodb.net/?appName=Cluster0";
+const TELEGRAM_TOKEN = "8237878031:AAE-yzw5LnU21u_lcN35NpOWbwBbVri451g";
+const TELEGRAM_GROUP_ID = "-1003985321869";
 
 const telegramBot = new TelegramBot(TELEGRAM_TOKEN, { polling: false });
 const messageStore = new Map();
